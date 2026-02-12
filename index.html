@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+<!--======================= header ==================================-->
+<header class="site-header">
+<div class="header-container">
+
+<!-- Logo -->
+<a href="#" class="header-logo">
+<img src="images/A.png" alt="官僚バンク">
+</a>
+
+<!-- Navigation -->
+<nav class="header-nav">
+<ul>
+<li><a href="#">官僚バンクとは</a></li>
+<li><a href="#">官僚バンクが選ばれる理由</a></li>
+<li><a href="#">ご利用の流れ</a></li>
+<li><a href="#">導入事例</a></li>
+</ul>
+</nav>
+
+<!-- Buttons -->
+<div class="header-buttons">
+<a href="#" class="btn btn-green">
+<div class="custom-btn">
+<span class="top-btn-text">官僚経験者の方</span>
+<span class="bottom-btn-text">登録する</span>
+</div>
+<div class="arrow-svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="7" height="7" viewBox="0 0 7 5" fill="none">
+<path d="M4.05556 4.05556L5.83333 2.27778M5.83333 2.27778L4.05556 0.5M5.83333 2.27778H0.5" stroke="#00C89B" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>  
+</a>
+<a href="#" class="btn btn-purple">
+<div class="custom-btn">
+<span class="top-btn-text">企業の方</span>
+<span class="bottom-btn-text">相談する</span>
+</div>
+<div class="arrow-svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="7" height="7" viewBox="0 0 7 5" fill="rgba(47, 43, 96, 1)">
+<path d="M4.05556 4.05556L5.83333 2.27778M5.83333 2.27778L4.05556 0.5M5.83333 2.27778H0.5" stroke="#2F2B60" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>  
+</a>
+<a href="#" class="btn btn-dark">
+<div class="custom-btn">
+<span class="top-btn-text">自治体の方</span>
+<span class="bottom-btn-text">相談する</span>
+</div>
+<div class="arrow-svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="7" height="7" viewBox="0 0 7 5" fill="rgba(67, 59, 146, 1)">
+<path d="M4.05556 4.05556L5.83333 2.27778M5.83333 2.27778L4.05556 0.5M5.83333 2.27778H0.5" stroke="#433B92" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>  
+</a>
+</div>
+
+<!-- Hamburger Menu Button -->
+<button class="hamburger-menu" id="hamburgerMenu" aria-label="Toggle menu">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="9" viewBox="0 0 24 9" fill="none">
+<line y1="0.5" x2="24" y2="0.5" stroke="#2C285F"/>
+<line x1="8" y1="8.5" x2="24" y2="8.5" stroke="#2C285F"/>
+</svg>
+</button>
+
+</div>
+</header>
+
+<!-- Off-Canvas Menu -->
+<div class="off-canvas-overlay" id="offCanvasOverlay"></div>
+<div class="off-canvas-menu" id="offCanvasMenu">
+<div class="off-canvas-header">
+<a href="#" class="off-canvas-logo">
+<img src="images/A.png" alt="官僚バンク">
+</a>
+<button class="close-menu" id="closeMenu" aria-label="Close menu">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M18 6L6 18M6 6L18 18" stroke="#2C285F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</button>
+</div>
+<nav class="off-canvas-nav">
+<ul>
+<li><a href="#">官僚バンクとは</a></li>
+<li><a href="#">官僚バンクが選ばれる理由</a></li>
+<li><a href="#">ご利用の流れ</a></li>
+<li><a href="#">導入事例</a></li>
+</ul>
+</nav>
+<div class="off-canvas-buttons">
+<a href="#" class="btn btn-green">
+<div class="custom-btn">
+<span class="top-btn-text">官僚経験者の方</span>
+<span class="bottom-btn-text">登録する</span>
+</div>
+<div class="arrow-svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="7" height="7" viewBox="0 0 7 5" fill="none">
+<path d="M4.05556 4.05556L5.83333 2.27778M5.83333 2.27778L4.05556 0.5M5.83333 2.27778H0.5" stroke="#00C89B" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>  
+</a>
+<a href="#" class="btn btn-purple">
+<div class="custom-btn">
+<span class="top-btn-text">企業の方</span>
+<span class="bottom-btn-text">相談する</span>
+</div>
+<div class="arrow-svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="7" height="7" viewBox="0 0 7 5" fill="rgba(47, 43, 96, 1)">
+<path d="M4.05556 4.05556L5.83333 2.27778M5.83333 2.27778L4.05556 0.5M5.83333 2.27778H0.5" stroke="#2F2B60" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>  
+</a>
+<a href="#" class="btn btn-dark">
+<div class="custom-btn">
+<span class="top-btn-text">自治体の方</span>
+<span class="bottom-btn-text">相談する</span>
+</div>
+<div class="arrow-svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="7" height="7" viewBox="0 0 7 5" fill="rgba(67, 59, 146, 1)">
+<path d="M4.05556 4.05556L5.83333 2.27778M5.83333 2.27778L4.05556 0.5M5.83333 2.27778H0.5" stroke="#433B92" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>  
+</a>
+</div>
+</div>
+<!--======================= header ==================================-->
+
+<!--======================= hero section ==================================-->
+<section class="hero-section">
+<div class="hero-container">
+<!-- Left Content -->
+<div class="hero-content">
+<p class="hero-top-text">
+官僚経験者と企業・法人をつなぐマッチングサービス
+</p>
+<h1>
+今すぐ動かしたい政策がある自治体へ。
+官僚OBの即戦力を速攻でアサインし、
+政策の実装を前に進めます。
+</h1>
+<p class="hero-desc">
+新制度・補助金・DX・危機対応など、
+「本当は急いで動かしたいけれど、人が足りない」
+そんな瞬間に、制度と現場を知る知見と経験のある専門人材を
+必要な期間・最適な形で投入します。
+</p>
+<a href="#" class="hero-btn">
+30分で無料相談する 
+<div class="arrow-svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="7" height="7" viewBox="0 0 7 5" fill="rgba(67, 59, 146, 1)">
+<path d="M4.05556 4.05556L5.83333 2.27778M5.83333 2.27778L4.05556 0.5M5.83333 2.27778H0.5" stroke="#433B92" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>
+</a>
+</div>
+<!-- Right Image Panel -->
+<div class="hero-image">
+<img src="images/Rectangle 7 (1).png" alt="Buildings" class="desktop-image">
+<img src="images/image11.png" alt="Buildings" class="mbl-image">
+</div>
+</div>
+</section>
+<!--======================= hero section ==================================-->
+
+<!--======================= third section ==================================-->
+<section class="problem-section">
+
+<div class="problem-wrapper">
+
+<!-- Top Label -->
+<p class="problem-label">
+自治体でよく起こるリアルな課題
+</p>
+
+<!-- Main Title -->
+<h2 class="problem-title">
+やらないといけないのは分かっている。<br>
+でも動かせる人がいない。
+</h2>
+
+
+<!-- Top Cards -->
+<div class="problem-cards">
+
+<!-- Card 1 -->
+<div class="problem-card">
+
+<h3>急に発生する政策ニーズ</h3>
+<div class="problem-custom-detail">
+<div class="problem-tags">
+<span>国の制度変更</span>
+<span>補助金対応</span>
+<span>制度設計</span>
+<span>政策立案</span>
+<span>指定管理・PFI/PPPの更新</span>
+<span>事業者不正への対応</span>
+<span>マスコミ対応</span>
+</div>
+</div>
+</div>
+
+
+<!-- Card 2 -->
+<div class="problem-card">
+
+<h3>庁内の制約</h3>
+
+<div class="problem-tags">
+<span>経験者がいない</span>
+<span>兼務で初動が遅い</span>
+<span>異動や採用が間に合わない</span>
+<span>年度内成果のプレッシャー</span>
+<span>管理職へのサポートが欲しい</span>
+</div>
+
+
+</div>
+
+</div>
+
+
+<!-- Arrow -->
+<div class="problem-arrow-custom">
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="52" viewBox="0 0 36 52" fill="none">
+<path d="M1.59998 1.59998L17.6 17.6L33.6 1.59998" stroke="#433B92" stroke-opacity="0.6" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1.59998 17.6L17.6 33.6L33.6 17.6" stroke="#433B92" stroke-opacity="0.8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1.59998 33.6L17.6 49.6L33.6 33.6" stroke="#433B92" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>
+
+
+<!-- Sub Title -->
+<h3 class="problem-subtitle">
+官僚OBがもたらす<span> 3つの価値</span>
+</h3>
+
+
+<!-- Bottom Cards -->
+<div class="problem-values">
+
+<div class="problem-value">
+<span>“</span>
+<p>制度を読み解き、<br>
+“やるべきこと”を整理する力</p>
+</div>
+
+<div class="problem-value">
+<span>“</span>
+<p> 庁内・議会・住民との<br>
+調整力</p>
+</div>
+
+<div class="problem-value">
+<span>“</span>
+<p> 各分野の専門性を<br>
+即投入できる実務力</p>
+</div>
+
+</div>
+
+
+<!-- CTA -->
+<div class="problem-cta-custom">
+<a href="#" class="hero-btn problem-cta">
+30分で無料相談する 
+<div class="arrow-svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="7" height="7" viewBox="0 0 7 5" fill="rgba(67, 59, 146, 1)">
+<path d="M4.05556 4.05556L5.83333 2.27778M5.83333 2.27778L4.05556 0.5M5.83333 2.27778H0.5" stroke="#433B92" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>
+</a>
+</div>
+</div>
+</section>
+<!--======================= third section ==================================-->
+
+
+<!--======================= fourth section ==================================--> 
+<div class="problem-section fourth-section">
+    <div class="problem-wrapper">
+        <div class="heading-header">
+            <h1>具体的な活用シーン</h1>
+            <p>「急な山」が来た時に、<span>確実にプロジェクトを前へ。</span></p>
+        </div>
+        <div class="custom-fourth-container">
+        <div class="first-row"> 
+            <div class="first-row-img">
+            <img src="images/contents.png" alt="">
+        </div>
+            <div class="heading-right">
+            <p class="first-heading-custom">新制度対応</p>
+             <p class="second-heading-custom">制度施行の準備</p> 
+            </div>
+        </div>
+         <div class="first-row"> 
+            <div class="first-row-img">
+            <img src="images/contents (1).png" alt="">
+        </div>
+            <div class="heading-right">
+            <p class="first-heading-custom">DX</p>
+             <p class="second-heading-custom">要件定義 → RFP作成 → 合意形成</p> 
+            </div>
+        </div>
+         <div class="first-row"> 
+            <div class="first-row-img">
+            <img src="images/_10.png" alt="">
+        </div>
+            <div class="heading-right">
+            <p class="first-heading-custom">事業者不正対応</p>
+             <p class="second-heading-custom">メディア対応・監査対策・行政処分</p> 
+            </div>
+        </div>
+         <div class="first-row"> 
+            <div class="first-row-img">
+            <img src="images/contents (2).png" alt="">
+        </div>
+            <div class="heading-right">
+            <p class="first-heading-custom">PPP / PFI</p>
+             <p class="second-heading-custom">枠組み設計 → 関係者調整・説明</p> 
+            </div>
+        </div>
+                 <div class="first-row"> 
+            <div class="first-row-img">
+            <img src="images/contents (3).png" alt="">
+        </div>
+            <div class="heading-right">
+            <p class="first-heading-custom">危機管理</p>
+             <p class="second-heading-custom">制圧・財源パッケージング → 連携スキーム</p> 
+            </div>
+        </div>
+                 <div class="first-row"> 
+            <div class="first-row-img">
+            <img src="images/contents (4).png" alt="">
+        </div>
+            <div class="heading-right">
+            <p class="first-heading-custom">会議体運営</p>
+             <p class="second-heading-custom">専門家会議・検討会の事務局運営 → 議論の可視化と合意形成・報告書作成</p> 
+            </div>
+        </div>
+        </div>
+    </div>
+</div>
+
+<!--======================= Fourth section ==================================-->
+
+
+<!--======================= Fifth section ==================================--> 
+
+
+    <section class="recruitment-section">
+        <div class="container">
+            <!-- Header -->
+            
+
+            <!-- Flow Steps -->
+            <div class="flow-container">
+                <div class="section-header">
+                <p class="subtitle">成果に繋がりやすい戦略</p>
+                <h2 class="title">導入の流れ</h2>
+            </div>
+                <div class="flow-steps">
+                    <!-- Step 1 -->
+                    <div class="step">
+                        <div class="step-number">
+                            <span class="day">DAY</span>
+                            <span class="number">0 - 3</span>
+                        </div>
+                        <div class="step-content">
+                            <h3 class="step-title">実務ヒアリング</h3>
+                            <p class="step-description">採用・教育・人事労務の実態把握、経営課題のヒアリング</p>
+                           <a href="#" class="btn btn-dark">
+<div class="custom-btn">
+<span class="top-btn-text">30分で無料相談する</span>
+</div>
+<div class="arrow-svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="7" height="7" viewBox="0 0 7 5" fill="rgba(47, 43, 96, 1)">
+<path d="M4.05556 4.05556L5.83333 2.27778M5.83333 2.27778L4.05556 0.5M5.83333 2.27778H0.5" stroke="#2F2B60" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>  
+</a>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="step">
+                        <div class="step-number">
+                             <span class="day">DAY</span>
+                            <span class="number">4 - 7</span>
+                        </div>
+                        <div class="step-content">
+                            <h3 class="step-title">年間契約ご提案　1ヶ月</h3>
+                            <p class="step-description">採用・教育改善・労務整備をご提案</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="step">
+                        <div class="step-number">
+                           <span class="day">DAY</span>
+                            <span class="number">8 - 10</span>
+                        </div>
+                        <div class="step-content">
+                            <h3 class="step-title">企画戦略・助成</h3>
+                            <p class="step-description">採用、就業規則改革とターゲット採用、助成金申請準備</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="step">
+                        <div class="step-number">
+                           <span class="day">DAY</span>
+                            <span class="number">11 - 14</span>
+                        </div>
+                        <div class="step-content">
+                            <h3 class="step-title">運用・モニター</h3>
+                            <p class="step-description">2ヶ月目、4ヶ月目、6ヶ月目でエスカレーション調査</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="step">
+                        <div class="step-number">
+                            <span class="day">以降</span>
+                        </div>
+                        <div class="step-content">
+                            <h3 class="step-title">モニタリング</h3>
+                            <p class="step-description">採用、定着化、一括利用状況確認とリストラ方法</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Benefits Section -->
+            <div class="benefits-section">
+                <h3 class="benefits-title">成果物イメージ</h3>
+                <div class="benefits-grid">
+                    <div class="benefits-column">
+                        <ul class="benefits-list">
+                            <li>求職者にリーチ施策の提供</li>
+                            <li>社員・採用・評価定着化イベント</li>
+                            <li>求人票・スカウト・SNSのための入社後モデル作成</li>
+                            <li>効果的集約施策「採用、定着化準備の実施運用」経営幹部実施・週間可視報告</li>
+                        </ul>
+                    </div>
+                    <div class="benefits-column">
+                        <ul class="benefits-list">
+                            <li>採用ビジョンパッケージシステムの構築</li>
+                            <li>走査登録トップ・社員訪問の効果化</li>
+                            <li>定着化の実施運用・最適規模の設定とマネジメント</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!--======================= Fifth section ==================================--> 
+
+
+
+
+
+<!--======================= sixth section ==================================--> 
+<div class="section">
+    <div class="page-width container-wrapper">
+        <div class="outer-box-div">
+            <div class="first-child"> 
+             <h1>初めての方へ</h1>
+            <a href="#" class="hero-btn btn-white">
+            30分で無料相談する 
+            <div class="arrow-svg">
+            <svg xmlns="http://www.w3.org/2000/svg" width="7" height="7" viewBox="0 0 7 5" fill="white">
+            <path d="M4.05556 4.05556L5.83333 2.27778M5.83333 2.27778L4.05556 0.5M5.83333 2.27778H0.5" stroke="white" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            </div>
+            </a>
+            </div>
+            <div class="second-child">
+                <ul>
+                    <li><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M9 18C10.1819 18 11.3522 17.7672 12.4442 17.3149C13.5361 16.8626 14.5282 16.1997 15.364 15.364C16.1997 14.5282 16.8626 13.5361 17.3149 12.4442C17.7672 11.3522 18 10.1819 18 9C18 7.8181 17.7672 6.64778 17.3149 5.55585C16.8626 4.46392 16.1997 3.47177 15.364 2.63604C14.5282 1.80031 13.5361 1.13738 12.4442 0.685084C11.3522 0.232792 10.1819 -1.76116e-08 9 0C6.61305 3.55683e-08 4.32387 0.948211 2.63604 2.63604C0.948212 4.32387 0 6.61305 0 9C0 11.3869 0.948212 13.6761 2.63604 15.364C4.32387 17.0518 6.61305 18 9 18ZM8.768 12.64L13.768 6.64L12.232 5.36L7.932 10.519L5.707 8.293L4.293 9.707L7.293 12.707L8.067 13.481L8.768 12.64Z" fill="white"/>
+</svg>&nbsp;&nbsp;&nbsp;課題の棚卸し／期限・成果の整理</li>
+                    <li><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M9 18C10.1819 18 11.3522 17.7672 12.4442 17.3149C13.5361 16.8626 14.5282 16.1997 15.364 15.364C16.1997 14.5282 16.8626 13.5361 17.3149 12.4442C17.7672 11.3522 18 10.1819 18 9C18 7.8181 17.7672 6.64778 17.3149 5.55585C16.8626 4.46392 16.1997 3.47177 15.364 2.63604C14.5282 1.80031 13.5361 1.13738 12.4442 0.685084C11.3522 0.232792 10.1819 -1.76116e-08 9 0C6.61305 3.55683e-08 4.32387 0.948211 2.63604 2.63604C0.948212 4.32387 0 6.61305 0 9C0 11.3869 0.948212 13.6761 2.63604 15.364C4.32387 17.0518 6.61305 18 9 18ZM8.768 12.64L13.768 6.64L12.232 5.36L7.932 10.519L5.707 8.293L4.293 9.707L7.293 12.707L8.067 13.481L8.768 12.64Z" fill="white"/>
+</svg>&nbsp;&nbsp;&nbsp;起案ひな形・説明スライド付き　要件定義テンプレート</li>
+                    <li><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M9 18C10.1819 18 11.3522 17.7672 12.4442 17.3149C13.5361 16.8626 14.5282 16.1997 15.364 15.364C16.1997 14.5282 16.8626 13.5361 17.3149 12.4442C17.7672 11.3522 18 10.1819 18 9C18 7.8181 17.7672 6.64778 17.3149 5.55585C16.8626 4.46392 16.1997 3.47177 15.364 2.63604C14.5282 1.80031 13.5361 1.13738 12.4442 0.685084C11.3522 0.232792 10.1819 -1.76116e-08 9 0C6.61305 3.55683e-08 4.32387 0.948211 2.63604 2.63604C0.948212 4.32387 0 6.61305 0 9C0 11.3869 0.948212 13.6761 2.63604 15.364C4.32387 17.0518 6.61305 18 9 18ZM8.768 12.64L13.768 6.64L12.232 5.36L7.932 10.519L5.707 8.293L4.293 9.707L7.293 12.707L8.067 13.481L8.768 12.64Z" fill="white"/>
+</svg>&nbsp;&nbsp;&nbsp;リスク・早期成果手順・ロードマップ案がわかる初期診断レポート（無償）</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+<!--======================= sixth section ==================================--> 
+
+
+
+<!-- =================seventh section========================== -->
+<div class="main-block">
+<section class="pricing-section">
+  <!-- Section Header -->
+  <div class="section-title">
+    <h2>料金・契約について</h2>
+  </div>
+  <p class="section-subtitle">既存委託や補助金との<br>
+組み合わせも設計できます。</p>
+
+  <!-- Cards Grid -->
+  <div class="cards-grid">
+
+    <!-- Card 1: スモールスタート -->
+    <div class="card">
+      <div class="card-label">スモールスタート（3ヶ月）</div>
+      <p class="card-title">免場対応 → 最小成果の創出</p>
+    </div>
+
+    <!-- Card 2: 集中伴走 -->
+    <div class="card">
+      <span class="card-label">集中伴走（1ヶ月目）</span>
+      <p class="card-title">制度設計 → 調達 → 実装</p>
+    </div>
+
+    <!-- Card 3: 常設アドバイザー -->
+    <div class="card">
+      <span class="card-label">常設アドバイザー（12ヶ月）</span>
+      <p class="card-title">年度横断で政策実装を支援</p>
+    </div>
+
+    <!-- Card 4: 個別見積もり -->
+    <div class="card">
+      <span class="card-label">個別見積もり</span>
+      <p class="card-title">役割 × 専門性 × 稼働時間で個別見積り<br>
+（月額／定額プロジェクト／日当など柔軟に設定）</p>
+    </div>
+
+  </div>
+
+  <!-- Compliance Section -->
+  <div class="compliance-section">
+    <h3 class="compliance-title">安心のコンプライアンス</h3>
+    <p class="compliance-text">
+登録者に不利益が生じない仕組みを整えています。<br>  利益相反管理や法令遵守の下で、透明性の高いマッチングを行います。<br>  個人情報は厳重に管理し、安心して登録いただけます。
+    </p>
+
+    <div class="badges">
+      <span class="badge">利益相反管理</span>
+      <span class="badge">守秘義務</span>
+      <span class="badge">コンプライアンス設計</span>
+    </div>
+  </div>
+
+  <!-- CTA Button -->
+  <div class="cta-wrapper-new">
+<a href="#" class="hero-btn problem-cta">
+30分で無料相談する 
+<div class="arrow-svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="7" height="7" viewBox="0 0 7 5" fill="rgba(67, 59, 146, 1)">
+<path d="M4.05556 4.05556L5.83333 2.27778M5.83333 2.27778L4.05556 0.5M5.83333 2.27778H0.5" stroke="#433B92" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+</a>
+  </div>
+
+</section>
+</div>
+
+<!-- =================seventh section========================== -->
+
+
+
+
+<!-- =================8th section========================== -->
+<div>
+    <div class="pricing-section">
+        <div class="heading-header"><h1>導入すべきかのチェックリスト</h1></div>
+      <div class="blocks-wrapper">
+        <div class="first-block-child">
+            <p>制度・政策対応</p>
+            <div class="multiple-inputs">
+                <div class="checkbox-main-div"><input type="checkbox"><label for="">通知の解釈が追いつかない</label></div>
+               <div class="checkbox-main-div"><input type="checkbox"><label for="">補助金準備が手薄</label></div>
+               <div class="checkbox-main-div"><input type="checkbox"><label for="">新制度の要件整理ができていない</label></div>
+              <div class="checkbox-main-div"> <input type="checkbox"><label for="">期限までに成果物が必要</label></div>
+            </div>
+        </div>
+        <div class="first-block-child">
+            <p>体制・リソース不足</p>
+            <div class="multiple-inputs">
+                <div class="checkbox-main-div"><input type="checkbox"><label for="">経験者がいない</label></div>
+               <div class="checkbox-main-div"><input type="checkbox"><label for="">初動が遅れている</label></div>
+               <div class="checkbox-main-div"><input type="checkbox"><label for="">新制度の要件整理ができていない</label></div>
+              <div class="checkbox-main-div"> <input type="checkbox"><label for="">期限までに成果物が必要</label></div>
+            </div>
+        </div>
+        <div class="first-block-child">
+            <p>庁内調整</p>
+            <div class="multiple-inputs">
+                <div class="checkbox-main-div"><input type="checkbox"><label for="">議会・住民説明資料がない</label></div>
+               <div class="checkbox-main-div"><input type="checkbox"><label for="">庁内合意の素材がない</label></div>
+               <div class="checkbox-main-div"><input type="checkbox"><label for="">部局調整が停滞</label></div>
+              
+            </div>
+        </div>
+        <div class="first-block-child">
+            <p>DX・危機管理</p>
+            <div class="multiple-inputs">
+                <div class="checkbox-main-div"><input type="checkbox"><label for="">標準仕様対応が遅れている</label></div>
+               <div class="checkbox-main-div"><input type="checkbox"><label for="">ベンダー調整が難航</label></div>
+               <div class="checkbox-main-div"><input type="checkbox"><label for="">危機対応の専門性が不足</label></div>
+            </div>
+        </div>
+        <div class="first-block-child">
+            <p>次年度・将来設計</p>
+            <div class="multiple-inputs">
+                <div class="checkbox-main-div"><input type="checkbox"><label for="">来年度予算・計画が未整備</label></div>
+               <div class="checkbox-main-div"><input type="checkbox"><label for="">引き継ぎ設計ができていない</label></div>
+              
+            </div>
+        </div>
+      </div>
+
+
+      <!-- cards section image card -->
+   <div class="main-image-card">
+        <div class="img-card-first">
+            <img src="Frame 49.png" alt="">
+            <p>要綱の読み替え → 申請書の行政言語化 → 複数採択／進捗の可視化</p>
+        </div>
+        <div class="img-card-first">
+            <img src="Frame 49.png" alt="">
+            <p>要綱の読み替え → 申請書の行政言語化 → 複数採択／進捗の可視化</p>
+        </div>
+        <div class="img-card-first">
+            <img src="Frame 49.png" alt="">
+            <p>要綱の読み替え → 申請書の行政言語化 → 複数採択／進捗の可視化</p>
+        </div>
+   </div>
+
+
+
+    </div>
+</div>
+
+
+
+
+<!-- =============form========================= -->
+<div class="main-custom-form">
+   <div class="container-form">
+        <h1>無料相談フォーム</h1>
+        <form>
+            <!-- 基本情報 Section -->
+            <div class="form-first-column">
+            <div class="section-title">基本情報</div>
+
+            <div class="form-group">
+                <label>所属名<span class="required">*</span></label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-group">
+                <label>氏名<span class="required">*</span></label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-group">
+                <label>住所（フリガナ）<span class="required">*</span></label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-group">
+                <label>メールアドレス<span class="required">*</span></label>
+                <input type="email" required>
+            </div>
+
+            <div class="form-group">
+                <label>メールアドレス（確認用）<span class="required">*</span></label>
+                <input type="email" required>
+            </div>
+
+            <div class="form-group">
+                <label>電話番号<span class="required">*</span></label>
+                <input type="text" required>
+            </div>
+
+            </div>
+
+            <!-- 希望条件 Section -->
+             <div class="main-ceckbox-group">
+            <div class="section-title">希望条件</div>
+
+            <div class="checkbox-group">
+                <label>希望する関わり方</label>
+                <div class="checkbox-row">
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="sales" name="consultation" value="管理職">
+                        <label for="sales" class="option-label">管理職</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="planning" name="consultation" value="顧問">
+                        <label for="planning" class="option-label">顧問</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="development" name="consultation" value="参与等">
+                        <label for="development" class="option-label">参与等</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="checkbox-group">
+                <label>契約形態</label>
+                <div class="checkbox-row">
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="fulltime" name="employment" value="雇用">
+                        <label for="fulltime" class="option-label">雇用</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="contract" name="employment" value="業務委託">
+                        <label for="contract" class="option-label">業務委託</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="parttime" name="employment" value="公的委嘱">
+                        <label for="parttime" class="option-label">公的委嘱</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="checkbox-group">
+                <label>稼働イメージ</label>
+                <div class="checkbox-row">
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="mon" name="workday" value="常勤">
+                        <label for="mon" class="option-label">常勤</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="tue" name="workday" value="非常勤">
+                        <label for="tue" class="option-label">非常勤</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="checkbox-group">
+                <label>勤務希望地</label>
+                <div class="checkbox-row">
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="oracle" name="certification" value="東京">
+                        <label for="東京" class="option-label">東京</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="java" name="certification" value="大阪">
+                        <label for="大阪" class="option-label">大阪</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="cc" name="certification" value="名古屋">
+                        <label for="名古屋" class="option-label">名古屋</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="php" name="certification" value="リモート">
+                        <label for="リモート" class="option-label">リモート</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="linux" name="certification" value="その他エリア">
+                        <label for="その他エリア" class="option-label">その他エリア</label>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="radio-group">
+                <label>希望年収レンジ</label>
+                <div class="radio-row">
+                    <div class="radio-item">
+                        <input type="radio" id="possible" name="relocation" value="300 - 600万">
+                        <label for="possible" class="option-label">300 - 600万</label>
+                    </div>
+                    <div class="radio-item">
+                        <input type="radio" id="impossible" name="relocation" value="600 - 800万">
+                        <label for="600 - 800万" class="option-label">600 - 800万</label>
+                    </div>
+                    <div class="radio-item">
+                        <input type="radio" id="impossible" name="relocation" value="800 - 1200万">
+                        <label for="800 - 1200万" class="option-label">800 - 1200万</label>
+                    </div>
+                    <div class="radio-item">
+                        <input type="radio" id="impossible" name="relocation" value="1200万以上">
+                        <label for="1200万以上" class="option-label">1200万以上</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="radio-group">
+                <label>開始可能時期</label>
+                <div class="radio-row">
+                    <div class="radio-item">
+                        <input type="radio" id="1ヶ月以内" name="timeslot" value="1ヶ月以内">
+                        <label for="1ヶ月以内" class="option-label">1ヶ月以内</label>
+                    </div>
+                    <div class="radio-item">
+                        <input type="radio" id="22-next" name="timeslot" value="3ヶ月以内">
+                        <label for="3ヶ月以内" class="option-label">3ヶ月以内</label>
+                    </div>
+                    <div class="radio-item">
+                        <input type="radio" id="shift" name="timeslot" value="6ヶ月以内">
+                        <label for="shift" class="option-label">6ヶ月以内</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class=" select-file">
+                <label>職務経歴書（任意）</label>
+                <div class="file-upload">
+  <input type="file" id="fileInput">
+  <label for="fileInput" class="file-btn">
+    ファイルを選択
+  </label>
+</div>
+            </div>
+                </div>
+            <div class="checkbox-with-label">
+                <input type="checkbox" id="privacy" required>
+                <label for="privacy">
+                    <a href="#">プライバシーポリシー</a>に同意する
+                </label>
+            </div>
+
+        <a href="#" type="submit" class="hero-btn problem-cta submit-button form-btn">
+送信する
+<div class="arrow-svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="7" height="7" viewBox="0 0 7 5" fill="rgba(67, 59, 146, 1)">
+<path d="M4.05556 4.05556L5.83333 2.27778M5.83333 2.27778L4.05556 0.5M5.83333 2.27778H0.5" stroke="#433B92" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+</a>
+        </form>
+    </div>
+</divdiv>
+
+
+
+
+
+
+
+
+<!-- =============form========================= -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- =================8th section========================== -->
+
+
+
+
+
+<!-- =================Footer section========================== -->
+<footer class="footer">
+<div class="footer-container">
+
+
+<!-- Left -->
+<div class="footer-left">
+<div class="footer-logo"><img src="logo.png" alt=""></div>
+
+<div class="footer-links footer-links-mbl">
+    <a href="#">官僚バンクとは</a>
+    <a href="#">官僚バンクが選ばれる理由</a>
+    <a href="#">ご利用の流れ</a>
+    <a href="#">導入事例</a>
+    <a href="#">お問い合わせ</a>
+    <a href="#">プライバシーポリシー</a>
+</div>
+
+
+
+
+<div class="footer-company">クラスノス株式会社</div>
+
+
+<div class="footer-info">
+〒108-0074<br />
+東京都港区高輪2丁目13-1 高輪231ビル 01号室<br />
+
+
+TEL 03-6826-9712　／　FAX 03-6826-9713<br />
+
+
+<p class="bottom-last-text">有料職業紹介事業許可番号<span>　13-ユ-316217</span></p>
+</div>
+</div>
+
+
+<!-- Right -->
+<div class="footer-right">
+<div class="footer-links">
+<a href="#">お問い合わせ</a>
+<a href="#">プライバシーポリシー</a>
+</div>
+
+
+</div>
+<div class="footer-copy">
+© 2022 Kranos Inc. All Rights Reserved.
+</div>
+<div><img src="logo (1).png" alt="" class="footer-bg-img"></div>
+</footer>
+
+<!-- =================Footer section========================== -->
+
+
+
+
+
+
+
+<script>
+    // Hamburger Menu Functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const hamburgerMenu = document.getElementById('hamburgerMenu');
+    const closeMenu = document.getElementById('closeMenu');
+    const offCanvasMenu = document.getElementById('offCanvasMenu');
+    const offCanvasOverlay = document.getElementById('offCanvasOverlay');
+    const body = document.body;
+
+    // Open menu
+    function openMenu() {
+        offCanvasMenu.classList.add('active');
+        offCanvasOverlay.classList.add('active');
+        body.classList.add('menu-open');
+    }
+
+    // Close menu
+    function closeMenuFunc() {
+        offCanvasMenu.classList.remove('active');
+        offCanvasOverlay.classList.remove('active');
+        body.classList.remove('menu-open');
+    }
+
+    // Event listeners
+    if (hamburgerMenu) {
+        hamburgerMenu.addEventListener('click', openMenu);
+    }
+
+    if (closeMenu) {
+        closeMenu.addEventListener('click', closeMenuFunc);
+    }
+
+    if (offCanvasOverlay) {
+        offCanvasOverlay.addEventListener('click', closeMenuFunc);
+    }
+
+    // Close menu when clicking on a nav link
+    const offCanvasLinks = document.querySelectorAll('.off-canvas-nav a');
+    offCanvasLinks.forEach(link => {
+        link.addEventListener('click', closeMenuFunc);
+    });
+
+    // Close menu on ESC key
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && offCanvasMenu.classList.contains('active')) {
+            closeMenuFunc();
+        }
+    });
+});
+</script>
+
+</body>
+</html>
